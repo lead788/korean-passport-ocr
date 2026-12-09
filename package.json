@@ -1,6 +1,6 @@
 {
   "name": "korean-passport-ocr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "여권 이미지에서 이름·번호·생년월일 같은 글자를 추출하는 Node.js 라이브러리 | Extract text fields from a passport image.",
   "keywords": [
     "korean",
